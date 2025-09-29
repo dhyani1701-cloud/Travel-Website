@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GlobeTrotter Travels — Home</title>
+  <meta name="description" content="GlobeTrotter Travels — explore the world with us" />
+  <link rel="icon" href="images/globetrotter.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="navbar" role="banner">
+    <div class="container row">
+      <div class="brand" onclick="location.href='index.html'">
+        <img src="images/globetrotter.jpg" alt="GlobeTrotter logo">
+        <div>
+          <div class="title">GlobeTrotter Travels</div>
+          <div class="tag">Discover · Experience · Cherish</div>
+        </div>
+      </div>
+
+      <nav class="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="#destinations">Destinations</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="cta-small" style="margin-left:10px">Plan Trip</a>
+      </nav>
+    </div>
+
+  <!-- HERO -->
+  <main id="home">
+    <section class="hero" style="background-image:url('images/hero-bg.jpg')">
+      <div class="hero-inner container">
+        <div class="text">
+          <div class="kicker">Explore Freely</div>
+          <h1>Unforgettable journeys crafted just for you</h1>
+          <p class="lead">From iconic landmarks to hidden gems, we design trips that let you truly feel the spirit of every destination.</p>
+          <div class="hero-actions">
+            <a class="btn" href="about.html">Learn About Us</a>
+            <a class="btn" href="contact.html">Enquire Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+  <!-- DESTINATIONS -->
+    <section class="section" id="destinations" aria-labelledby="dest-title">
+      <div class="container">
+        <h2 id="dest-title" class="section-title">Popular Getaways</h2>
+        <p class="lead center">Handpicked destinations that our travelers love the most.</p>
+
+        <div class="grid" role="list">
+          <article class="card" role="listitem">
+            <div class="thumb"><img src="images/switzerland.jpg" alt="Switzerland"></div>
+            <div class="card-body">
+              <h3>Switzerland</h3>
+              <p>Breathtaking mountains, sparkling lakes, and serene retreats.</p>
+              <div class="meta">
+                <span class="pill">Starting ₹70,000</span>
+                <a class="btn" href="contact.html">Enquire</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" role="listitem">
+            <div class="thumb"><img src="images/mexico.jpg" alt="Mexico"></div>
+            <div class="card-body">
+              <h3>Mexico</h3>
+              <p>Sun-kissed beaches, lively traditions, and colorful streets.</p>
+              <div class="meta">
+                <span class="pill">Starting ₹45,000</span>
+                <a class="btn" href="contact.html">Enquire</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" role="listitem">
+            <div class="thumb"><img src="images/lima.jpg" alt="Lima, Peru"></div>
+            <div class="card-body">
+              <h3>Lima, Peru</h3>
+              <p>A fusion of ancient history, ocean views, and culinary wonders.</p>
+              <div class="meta">
+                <span class="pill">Starting ₹50,000</span>
+                <a class="btn" href="contact.html">Enquire</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+</section>
+</main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 GlobeTrotter Travels. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
